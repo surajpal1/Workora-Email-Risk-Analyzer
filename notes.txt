@@ -1,0 +1,3 @@
+I would report all six emails marked High or Very high as phishing. These include the Kestrel Bank look-alike sender, fake sign-in alert, parcel fee request, fake storage warning, suspicious invoice attachment, and gift-card request. They show signs such as fake domains, urgent language, requests for payment or sensitive information, and suspicious attachments.
+
+The strongest sign for me is a mismatch between the sender's claimed identity and the actual email domain. One thing Mail Check could miss is a social-engineering email that passes SPF, DKIM and DMARC checks. For example, the principal gift-card email passed all three checks but still asked for gift-card codes.
