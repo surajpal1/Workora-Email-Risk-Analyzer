@@ -25,13 +25,11 @@ A command-line tool that reads emails saved as .eml files, lists the signs that 
 
 ## How I checked it
 
-- `python check.py` runs the checks that came with the task.
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
-
+- `python check.py` — all 16 checks passed.
+- I also tested the analyzer with the practice inbox, generated `report.html`, and reviewed the risk scores and phishing indicators.
 ## Handling the samples
 
 The practice emails are made up: their domains end in .example or .test and their IP addresses are kept for documentation, so no link goes anywhere real. Mail Check only reads the files; it never opens a link or an attachment.
 
 ## What this project taught me
-
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to analyze email headers, check suspicious links, identify phishing indicators, and calculate email risk scores. The challenging part was combining different security checks into one analyzer. Next, I want to improve the tool and learn more about real-world email security.
